@@ -1,0 +1,29 @@
+# build artifacts
+build/
+*.o
+*.a
+*.so
+*.exe
+
+# ---------------------------------------------------------------------------
+# SECRETS — never commit an Apple MFi identity or any key/cert in this (public)
+# repository. The integrator supplies certificate.p7b + identity.pk8 at build
+# time, out of tree.
+# ---------------------------------------------------------------------------
+offline-mfi/
+**/offline-mfi/
+mfi/
+**/mfi/
+MFI/
+**/MFI/
+*.p7b
+*.pk8
+*.pem
+*.key
+*.der
+*.cer
+*.crt
+*.p12
+*.pfx
+certificate.*
+identity.*
